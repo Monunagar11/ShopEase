@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Product Name",
+    "price": "123.65",
+    "currency": "Rs",
+    "image": "./img/product-1.jpg",
+    "rating": "2.5"
+  },
+  {
+    "id": 2,
+    "name": "Product Name",
+    "price": "123.65",
+    "currency": "Rs",
+    "image": "./img/product-2.jpg",
+    "rating": "4"
+  },
+  {
+    "id": 3,
+    "name": "Product Name",
+    "price": "123.65",
+    "currency": "Rs",
+    "image": "./img/product-3.jpg",
+    "rating": "5"
+  },
+  {
+    "id": 4,
+    "name": "Product Name",
+    "price": "123.65",
+    "currency": "Rs",
+    "image": "./img/product-4.jpg",
+    "rating": "3.5"
+  },
+  {
+    "id": 5,
+    "name": "Product Name",
+    "price": "123.65",
+    "currency": "Rs",
+    "image": "./img/product-1.jpg",
+    "rating": "4"
+  },
+  {
+    "id": 6,
+    "name": "Product Name",
+    "price": "123.65",
+    "currency": "Rs",
+    "image": "./img/product-2.jpg",
+    "rating": "4.5"
+  },
+  {
+    "id": 7,
+    "name": "Product Name",
+    "price": "123.65",
+    "currency": "Rs",
+    "image": "./img/product-3.jpg",
+    "rating": "5"
+  },
+  {
+    "id": 8,
+    "name": "Product Name",
+    "price": "123.65",
+    "currency": "Rs",
+    "image": "./img/product-4.jpg",
+    "rating": "4.7"
+  }
+]

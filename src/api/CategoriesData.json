@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Men's Fashion",
+    "products": 100,
+    "image": "./img/cat-3.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Electronics",
+    "products": 100,
+    "image": "./img/cat-1.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Home Appliances",
+    "products": 100,
+    "image": "./img/cat-4.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Beauty & Health",
+    "products": 100,
+    "image": "./img/cat-2.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Toys & Games",
+    "products": 100,
+    "image": "./img/cat-1.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Sports Gear",
+    "products": 100,
+    "image": "./img/cat-4.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Women's Fashion",
+    "products": 100,
+    "image": "./img/cat-2.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Footwear",
+    "products": 100,
+    "image": "./img/cat-3.jpg"
+  }
+]
